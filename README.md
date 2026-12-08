@@ -129,13 +129,8 @@ Different versions of the plugin support different versions of Capacitor:
 | Capacitor  | Plugin |
 |------------|--------|
 | v2         | v0.3   |
-| v3         | v1     |
-| v4         | v1     |
-| v5         | v1     |
-| v6         | v1     |
-| v7         | v1     |
-
-Read the documentation for v0.3 [here](https://github.com/capacitor-community/background-geolocation/tree/0.3.x).
+| v3-v8      | v1     |
+| v9         | v2     |
 
 ```sh
 npm install @capacitor-community/background-geolocation
@@ -213,6 +208,11 @@ Configration specific to Android can be made in `strings.xml`:
 ```
 
 ## Changelog
+
+### v2.0.0
+- BREAKING: Requires Capacitor v9. Use v1 for Capacitor v3 to v8.
+- BREAKING: The minimum supported iOS version is now 16, and the minimum Android SDK is now 26.
+- Add support for Capacitor v9.
 
 ### v1.2.27
 - Add support for Capacitor v8.

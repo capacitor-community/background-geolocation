@@ -1,6 +1,6 @@
 {
     "name": "@capacitor-community/background-geolocation",
-    "version": "1.3.2",
+    "version": "2.0.0",
     "description": "Receive geolocation updates even while the app is in the background.",
     "repository": {
         "type": "git",
@@ -23,12 +23,12 @@
         "ios/Podfile*"
     ],
     "devDependencies": {
-        "@capacitor/android": "^8.0.0",
-        "@capacitor/core": "^8.0.0",
-        "@capacitor/ios": "^8.0.0"
+        "@capacitor/android": "^9.1.1",
+        "@capacitor/core": "^9.1.1",
+        "@capacitor/ios": "^9.1.1"
     },
     "peerDependencies": {
-        "@capacitor/core": ">=3.0.0"
+        "@capacitor/core": ">=9.0.0"
     },
     "capacitor": {
         "ios": {

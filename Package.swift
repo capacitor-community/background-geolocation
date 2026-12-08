@@ -3,7 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "CapacitorCommunityBackgroundGeolocation",
-    platforms: [.iOS(.v12)],
+    platforms: [.iOS(.v16)],
     products: [
         .library(
             name: "CapacitorCommunityBackgroundGeolocation",
@@ -11,17 +11,13 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(
-            url: "https://github.com/ionic-team/capacitor-swift-pm.git",
-            "7.0.0"..<"99.0.0"
-        )
+        .package(name: "capacitor-ios", path: "example/ios/App/CapApp-SPM/symlinks/capacitor-ios")
     ],
     targets: [
         .target(
             name: "BackgroundGeolocationPlugin",
             dependencies: [
-                .product(name: "Capacitor", package: "capacitor-swift-pm"),
-                .product(name: "Cordova", package: "capacitor-swift-pm")
+                .product(name: "Capacitor", package: "capacitor-ios")
             ],
             path: "ios/Plugin/Swift"
         )
